@@ -1,0 +1,89 @@
+{
+  "name": "swe-atlas",
+  "version": "3.4.1",
+  "description": "Turn Claude Code into a senior AI software engineer agent that also runs in OpenAI Codex and Google Antigravity: a minimum lovable product by default, a fast development loop with tests in the background, multi-project memory, skills, subagents, slash commands, secrets, database access and deploy runbooks, scaffolded with one command. A pragmatic alternative to spec-driven development.",
+  "bin": {
+    "swe-atlas": "bin/install.js"
+  },
+  "scripts": {
+    "test": "node test/run.cjs",
+    "prepack": "node -e \"require('fs').copyFileSync('.gitignore','gitignore')\"",
+    "postpack": "node -e \"require('fs').rmSync('gitignore',{force:true})\"",
+    "postversion": "git push --follow-tags"
+  },
+  "files": [
+    "bin/",
+    "misc/self/",
+    ".claude/atlas-manifest.json",
+    ".claude/agents/",
+    ".claude/commands/",
+    ".claude/hooks/",
+    ".claude/reference/",
+    ".claude/rules/",
+    ".claude/scripts/",
+    ".claude/templates/",
+    ".claude/skills/",
+    "claude_md_variants/",
+    "misc/archive/",
+    "misc/images/",
+    "docs/external-information/claude-hooks-guide.md",
+    "docs/external-information/claude-hooks-reference.md",
+    ".mcp.json",
+    ".playwright/cli.config.json",
+    "NOTES.md",
+    "gitignore",
+    "neuron-activation.gif"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude",
+    "anthropic",
+    "opus",
+    "fable",
+    "ai-agent",
+    "ai-coding-agent",
+    "coding-agent",
+    "ai-software-engineer",
+    "software-engineer",
+    "claude-code-template",
+    "claude-code-skills",
+    "claude-code-agents",
+    "subagents",
+    "slash-commands",
+    "claude-md",
+    "spec-driven-development",
+    "wireframe",
+    "prototype",
+    "developer-tools",
+    "scaffolding",
+    "llm",
+    "atlas",
+    "multi-project",
+    "codex",
+    "antigravity",
+    "agents-md",
+    "minimum-lovable-product",
+    "project-memory",
+    "software-engineer-agent",
+    "agentic-coding",
+    "vibe-coding",
+    "ai-developer",
+    "codex-cli",
+    "openai-codex",
+    "agent-skills",
+    "mlp"
+  ],
+  "author": "Syahiid Kamil",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas.git"
+  },
+  "homepage": "https://www.npmjs.com/package/swe-atlas",
+  "bugs": {
+    "url": "https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
